@@ -1,24 +1,27 @@
 # Data-Modeling-and-Transformation-Strategy
-Week 2 – Data Modeling and Transformation Strategy
-Project Description
-This project focuses on designing a structured data model and implementing data transformation strategies using Microsoft Power BI. The objective is to convert raw business data into meaningful, accurate, and analysis-ready information for dashboard development.
+# Week 2 – Data Modeling and Transformation Strategy
 
-The project covers data cleaning, transformation, schema design, table relationships, normalization, denormalization, DAX functions, and data quality assessment.
-Key Features
-- Star schema data modeling
+## Project Description
+This project focuses on transforming raw business data into structured, accurate, and analysis-ready data using Microsoft Power BI. It covers data modeling, data transformation, schema design, DAX functions, and data quality assessment for interactive dashboard development.
+
+## Key Features
+- Star Schema Data Modeling
 - Entity Relationship Diagram (ERD)
-- Power Query data transformation
-- Data cleaning and preprocessing
-- DAX calculations and measures
-- Normalization and denormalization
-- Data quality validation
-- Error handling and consistency checks
-Tools and Technologies
+- Power Query Data Transformation
+- Data Cleaning and Preprocessing
+- Normalization and Denormalization
+- DAX Functions and Measures
+- Data Quality Assessment
+- Error Handling and Validation
+
+## Tools and Technologies
 - Microsoft Power BI
 - Power Query
-- DAX (Data Analysis Expressions)
+- DAX
 - Microsoft Excel
-Project Outcome
-A structured, reliable, and optimized data model that supports interactive dashboards, business analytics, and informed decision-making.
-Author
+
+## Project Outcome
+Developed a structured and reliable data modeling strategy that supports interactive dashboards, business analytics, and informed decision-making.
+
+## Author
 Jisha.C
